@@ -54,17 +54,19 @@ I also build **Shopify** solutions (custom stores & modules) and contribute to *
   <img src="https://img.shields.io/badge/Astro-111827?style=for-the-badge&logo=astro&logoColor=FF5D01" />
   <img src="https://img.shields.io/badge/Three.js-111827?style=for-the-badge&logo=threedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/n8n-111827?style=for-the-badge&logo=n8n&logoColor=EA4B71" />
+  <img src="https://img.shields.io/badge/Laravel-111827?style=for-the-badge&logo=laravel&logoColor=FF2D20" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
 </p>
 
 ---
 
-## Featured (public)
-- **PixnMagnet (WIP)** — event SaaS: gallery + editor + printing  
-  Repo: (add link) · Demo: (add link)
+## Featured
+- **PixnMagnet (Private)** — Event SaaS: gallery + editor + printing  
+  **Stack:** Next.js · NestJS · PostgreSQL · Prisma · Stripe (planned)  
+  🔒 Code is private (NDA). Public case study: (link a tu repo showcase aquí)
+
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=znup&show_icons=true&hide_title=true&cache_seconds=1800)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=znup&layout=compact&cache_seconds=1800)
 
 
